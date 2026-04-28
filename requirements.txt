@@ -1,0 +1,15 @@
+datasets
+sentence-transformers
+numpy
+pandas
+matplotlib
+seaborn
+tqdm
+rouge-score
+sumy
+nltk
+streamlit
+scikit-learn
+requests
+python-dotenv
+openai
